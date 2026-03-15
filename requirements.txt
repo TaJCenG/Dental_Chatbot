@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+python-jose
+passlib[bcrypt]
+twilio
+apscheduler
+python-dotenv
+openai
+pydantic

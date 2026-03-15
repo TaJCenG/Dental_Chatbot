@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Dental Clinic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Dental Clinic</h2>
+
+<h3>Book Appointment</h3>
+
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="Phone">
+<input id="problem" placeholder="Problem">
+
+<label for="date">Appointment Date:</label>
+<input id="date" type="date" placeholder="Select date" title="Select appointment date">
+
+<label for="time">Appointment Time:</label>
+<select id="time" title="Select appointment time">
+<option>10:00</option>
+<option>10:30</option>
+<option>11:00</option>
+<option>11:30</option>
+<option>12:00</option>
+<option>4:00</option>
+<option>4:30</option>
+<option>5:00</option>
+</select>
+
+<button onclick="book()">Book Appointment</button>
+
+<hr>
+
+<h3>Ask Dental Assistant</h3>
+
+<input id="chatInput" placeholder="Ask something...">
+<button onclick="sendChat()">Ask</button>
+
+<div id="chatOutput"></div>
+
+</div>
+
+<script src="booking.js"></script>
+<script src="chat.js"></script>
+
+</body>
+</html>
