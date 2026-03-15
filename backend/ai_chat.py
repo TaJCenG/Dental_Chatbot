@@ -1,7 +1,6 @@
 from openai import OpenAI
 import os
-OPENAI_API_KEY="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"
-
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 client = OpenAI(api_key=(OPENAI_API_KEY))
 
 def ask_ai(question):
